@@ -336,6 +336,7 @@ if (base == nextSeqNum) {
     /** Called with stateLock held for a qualifying duplicate ACK. */
     private void handleDuplicateAck(int ack, long now) {
         duplicateAckCount++;
+        duplicateAcks++;
 logDuplicateAck(ack);
 
 if (duplicateAckCount == 3 && fastRetransmittedBase != base) {
@@ -368,6 +369,7 @@ retransmit(base, "fast_retransmit", now);
     fastRetransmittedBase = -1;
 
     rtoMs = Math.min(rtoMs * 2, MAX_RTO_MS);
+    timeouts++;
 
     logTimeout(outstanding, rtoBefore);
     logCwnd();
