@@ -237,13 +237,18 @@ public class sender {
 
     /** Called with stateLock held; return a sleep of 1..10 ms until the next check. */
     private long sendStep(long now) {
-        fillWindow(now);
-
+        // Check the timer BEFORE sending new data. If the timer has already expired,
+        // new segments must not slip out ahead of the TIMEOUT and join its resend range.
         if (timerRunning && millis(now - timerStartedNanos) >= rtoMs) {
             handleTimeout(now);
         }
 
-        return 1L;
+        fillWindow(now);
+
+        // Sleep until the timer is due, but poll at least every 10 ms.
+        if (!timerRunning) return 1L;
+        double remainingMs = rtoMs - millis(now - timerStartedNanos);
+        return Math.max(1L, Math.min(10L, (long) Math.floor(remainingMs)));
     }
 
     /** Called with stateLock held. A first send advances nextSeqNum exactly once. */
