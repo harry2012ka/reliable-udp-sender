@@ -365,7 +365,7 @@ public class sender {
         cwnd = 1;
         caAckCredits = 0;
         duplicateAckCount = 0;
-        fastRetransmittedBase = -1;
+        // Note: fastRetransmittedBase is NOT cleared here. Only a new base clears it.
 
         logTimeout(outstanding, rtoBefore);
         logCwnd();
