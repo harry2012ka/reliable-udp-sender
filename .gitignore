@@ -1,0 +1,15 @@
+# build output
+*.class
+a.out
+*.o
+
+# test data and run output
+*.bin
+*.received
+output/
+tmp/
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
