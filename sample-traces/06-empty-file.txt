@@ -1,2 +1,2 @@
-COMPLETE segments=0 retransmissions=0 time=20.901
-STATS segments_sent=0 retransmissions=0 dup_acks=0 timeouts=0 final_cwnd=1 avg_rtt=0.000 total_time=20.901
+COMPLETE segments=0 retransmissions=0 time=23.592
+STATS segments_sent=0 retransmissions=0 dup_acks=0 timeouts=0 final_cwnd=1 avg_rtt=0.000 total_time=23.592

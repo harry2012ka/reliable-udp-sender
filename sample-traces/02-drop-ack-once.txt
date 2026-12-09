@@ -1,131 +1,130 @@
 CWND cwnd=1 ssthresh=64 phase=slow_start
 SEND seq=0 size=1000
-ACK ack=0 rtt=47.000
-RTT sample=47.000 estimated=47.000 deviation=23.500 timeout=141.001
+ACK ack=0 rtt=38.038
+RTT sample=38.038 estimated=38.038 deviation=19.019 timeout=114.115
 CWND cwnd=2 ssthresh=64 phase=slow_start
 SEND seq=1 size=1000
 SEND seq=2 size=1000
-ACK ack=2 rtt=37.648
-RTT sample=37.648 estimated=45.831 deviation=19.963 timeout=125.683
-CWND cwnd=3 ssthresh=64 phase=slow_start
+ACK ack=2 rtt=37.613
+RTT sample=37.613 estimated=37.985 deviation=14.371 timeout=100.000
 CWND cwnd=4 ssthresh=64 phase=slow_start
 SEND seq=3 size=1000
 SEND seq=4 size=1000
 SEND seq=5 size=1000
 SEND seq=6 size=1000
-ACK ack=3 rtt=34.766
-RTT sample=34.766 estimated=44.448 deviation=17.739 timeout=115.403
+ACK ack=3 rtt=31.385
+RTT sample=31.385 estimated=37.160 deviation=12.428 timeout=100.000
 CWND cwnd=5 ssthresh=64 phase=slow_start
+ACK ack=4 rtt=31.810
+RTT sample=31.810 estimated=36.491 deviation=10.659 timeout=100.000
+CWND cwnd=6 ssthresh=64 phase=slow_start
+ACK ack=5 rtt=33.582
+RTT sample=33.582 estimated=36.128 deviation=8.721 timeout=100.000
+CWND cwnd=7 ssthresh=64 phase=slow_start
+ACK ack=6 rtt=34.142
+RTT sample=34.142 estimated=35.880 deviation=7.037 timeout=100.000
+CWND cwnd=8 ssthresh=64 phase=slow_start
 SEND seq=7 size=1000
 SEND seq=8 size=1000
-ACK ack=4 rtt=36.626
-RTT sample=36.626 estimated=43.470 deviation=15.259 timeout=104.508
-CWND cwnd=6 ssthresh=64 phase=slow_start
-ACK ack=5 rtt=37.851
-RTT sample=37.851 estimated=42.768 deviation=12.849 timeout=100.000
-CWND cwnd=7 ssthresh=64 phase=slow_start
-ACK ack=6 rtt=38.163
-RTT sample=38.163 estimated=42.192 deviation=10.788 timeout=100.000
-CWND cwnd=8 ssthresh=64 phase=slow_start
 SEND seq=9 size=1000
 SEND seq=10 size=1000
 SEND seq=11 size=1000
 SEND seq=12 size=1000
 SEND seq=13 size=1000
 SEND seq=14 size=1000
-ACK ack=7 rtt=33.702
-RTT sample=33.702 estimated=41.131 deviation=10.214 timeout=100.000
+ACK ack=7 rtt=31.181
+RTT sample=31.181 estimated=35.292 deviation=6.453 timeout=100.000
+ACK ack=8 rtt=33.918
+RTT sample=33.918 estimated=35.120 deviation=5.183 timeout=100.000
+ACK ack=9 rtt=34.227
+RTT sample=34.227 estimated=35.009 deviation=4.110 timeout=100.000
+ACK ack=10 rtt=34.455
+RTT sample=34.455 estimated=34.940 deviation=3.221 timeout=100.000
+ACK ack=11 rtt=34.734
+RTT sample=34.734 estimated=34.914 deviation=2.467 timeout=100.000
+ACK ack=12 rtt=35.591
+RTT sample=35.591 estimated=34.999 deviation=2.020 timeout=100.000
+ACK ack=13 rtt=35.882
+RTT sample=35.882 estimated=35.109 deviation=1.736 timeout=100.000
+ACK ack=14 rtt=36.083
+RTT sample=36.083 estimated=35.231 deviation=1.545 timeout=100.000
 SEND seq=15 size=1000
-ACK ack=8 rtt=36.338
-RTT sample=36.338 estimated=40.532 deviation=8.858 timeout=100.000
 SEND seq=16 size=1000
-ACK ack=9 rtt=33.133
-RTT sample=33.133 estimated=39.607 deviation=8.494 timeout=100.000
 SEND seq=17 size=1000
-ACK ack=10 rtt=36.206
-RTT sample=36.206 estimated=39.182 deviation=7.220 timeout=100.000
-ACK ack=11 rtt=36.904
-RTT sample=36.904 estimated=38.897 deviation=5.985 timeout=100.000
-ACK ack=12 rtt=37.216
-RTT sample=37.216 estimated=38.687 deviation=4.909 timeout=100.000
 SEND seq=18 size=1000
 SEND seq=19 size=1000
 SEND seq=20 size=1000
-ACK ack=13 rtt=38.694
-RTT sample=38.694 estimated=38.688 deviation=3.684 timeout=100.000
-ACK ack=14 rtt=39.026
-RTT sample=39.026 estimated=38.730 deviation=2.847 timeout=100.000
 SEND seq=21 size=1000
 SEND seq=22 size=1000
-ACK ack=15 rtt=31.712
-RTT sample=31.712 estimated=37.853 deviation=3.890 timeout=100.000
+ACK ack=15 rtt=32.024
+RTT sample=32.024 estimated=34.830 deviation=1.961 timeout=100.000
+ACK ack=16 rtt=33.313
+RTT sample=33.313 estimated=34.640 deviation=1.850 timeout=100.000
+ACK ack=17 rtt=33.628
+RTT sample=33.628 estimated=34.514 deviation=1.640 timeout=100.000
+ACK ack=18 rtt=33.861
+RTT sample=33.861 estimated=34.432 deviation=1.393 timeout=100.000
+ACK ack=19 rtt=34.099
+RTT sample=34.099 estimated=34.391 deviation=1.128 timeout=100.000
+ACK ack=20 rtt=34.309
+RTT sample=34.309 estimated=34.380 deviation=0.867 timeout=100.000
+ACK ack=21 rtt=34.517
+RTT sample=34.517 estimated=34.397 deviation=0.684 timeout=100.000
+ACK ack=22 rtt=34.734
+RTT sample=34.734 estimated=34.439 deviation=0.597 timeout=100.000
 SEND seq=23 size=1000
-ACK ack=16 rtt=31.647
-RTT sample=31.647 estimated=37.077 deviation=4.469 timeout=100.000
 SEND seq=24 size=1000
-ACK ack=17 rtt=31.937
-RTT sample=31.937 estimated=36.435 deviation=4.637 timeout=100.000
 SEND seq=25 size=1000
-ACK ack=18 rtt=33.049
-RTT sample=33.049 estimated=36.011 deviation=4.324 timeout=100.000
 SEND seq=26 size=1000
-ACK ack=19 rtt=33.847
-RTT sample=33.847 estimated=35.741 deviation=3.784 timeout=100.000
-ACK ack=20 rtt=34.205
-RTT sample=34.205 estimated=35.549 deviation=3.222 timeout=100.000
-ACK ack=21 rtt=32.148
-RTT sample=32.148 estimated=35.124 deviation=3.267 timeout=100.000
-ACK ack=22 rtt=32.350
-RTT sample=32.350 estimated=34.777 deviation=3.144 timeout=100.000
 SEND seq=27 size=1000
 SEND seq=28 size=1000
 SEND seq=29 size=1000
 SEND seq=30 size=1000
-ACK ack=23 rtt=33.349
-RTT sample=33.349 estimated=34.598 deviation=2.715 timeout=100.000
-ACK ack=24 rtt=32.466
-RTT sample=32.466 estimated=34.332 deviation=2.569 timeout=100.000
+ACK ack=23 rtt=34.658
+RTT sample=34.658 estimated=34.467 deviation=0.502 timeout=100.000
+ACK ack=24 rtt=35.056
+RTT sample=35.056 estimated=34.540 deviation=0.524 timeout=100.000
+ACK ack=25 rtt=35.231
+RTT sample=35.231 estimated=34.627 deviation=0.566 timeout=100.000
+ACK ack=26 rtt=35.395
+RTT sample=35.395 estimated=34.723 deviation=0.616 timeout=100.000
+ACK ack=27 rtt=35.573
+RTT sample=35.573 estimated=34.829 deviation=0.675 timeout=100.000
+ACK ack=28 rtt=35.775
+RTT sample=35.775 estimated=34.947 deviation=0.743 timeout=100.000
+ACK ack=29 rtt=35.937
+RTT sample=35.937 estimated=35.071 deviation=0.804 timeout=100.000
+ACK ack=30 rtt=37.291
+RTT sample=37.291 estimated=35.348 deviation=1.158 timeout=100.000
 SEND seq=31 size=1000
 SEND seq=32 size=1000
-ACK ack=25 rtt=34.236
-RTT sample=34.236 estimated=34.320 deviation=1.951 timeout=100.000
-ACK ack=26 rtt=31.814
-RTT sample=31.814 estimated=34.007 deviation=2.090 timeout=100.000
-ACK ack=27 rtt=31.201
-RTT sample=31.201 estimated=33.656 deviation=2.269 timeout=100.000
 SEND seq=33 size=1000
 SEND seq=34 size=1000
 SEND seq=35 size=1000
-ACK ack=28 rtt=33.262
-RTT sample=33.262 estimated=33.607 deviation=1.800 timeout=100.000
-ACK ack=29 rtt=33.655
-RTT sample=33.655 estimated=33.613 deviation=1.362 timeout=100.000
-ACK ack=30 rtt=33.971
-RTT sample=33.971 estimated=33.658 deviation=1.111 timeout=100.000
 SEND seq=36 size=1000
 SEND seq=37 size=1000
 SEND seq=38 size=1000
-ACK ack=31 rtt=34.388
-RTT sample=34.388 estimated=33.749 deviation=1.016 timeout=100.000
-ACK ack=32 rtt=34.796
-RTT sample=34.796 estimated=33.880 deviation=1.024 timeout=100.000
+ACK ack=31 rtt=35.780
+RTT sample=35.780 estimated=35.402 deviation=0.977 timeout=100.000
+ACK ack=32 rtt=36.083
+RTT sample=36.083 estimated=35.487 deviation=0.903 timeout=100.000
+ACK ack=33 rtt=36.292
+RTT sample=36.292 estimated=35.588 deviation=0.878 timeout=100.000
+ACK ack=34 rtt=36.426
+RTT sample=36.426 estimated=35.693 deviation=0.868 timeout=100.000
+ACK ack=35 rtt=37.740
+RTT sample=37.740 estimated=35.949 deviation=1.163 timeout=100.000
+ACK ack=36 rtt=37.959
+RTT sample=37.959 estimated=36.200 deviation=1.375 timeout=100.000
+ACK ack=37 rtt=38.113
+RTT sample=38.113 estimated=36.439 deviation=1.509 timeout=100.000
+ACK ack=38 rtt=38.308
+RTT sample=38.308 estimated=36.673 deviation=1.599 timeout=100.000
 SEND seq=39 size=1000
 SEND seq=40 size=500
-ACK ack=33 rtt=30.932
-RTT sample=30.932 estimated=33.511 deviation=1.505 timeout=100.000
-ACK ack=34 rtt=32.313
-RTT sample=32.313 estimated=33.361 deviation=1.428 timeout=100.000
-ACK ack=35 rtt=34.299
-RTT sample=34.299 estimated=33.479 deviation=1.305 timeout=100.000
-ACK ack=36 rtt=31.504
-RTT sample=31.504 estimated=33.232 deviation=1.473 timeout=100.000
-ACK ack=37 rtt=31.677
-RTT sample=31.677 estimated=33.037 deviation=1.493 timeout=100.000
-ACK ack=38 rtt=31.865
-RTT sample=31.865 estimated=32.891 deviation=1.413 timeout=100.000
-ACK ack=39 rtt=31.470
-RTT sample=31.470 estimated=32.713 deviation=1.415 timeout=100.000
-ACK ack=40 rtt=32.144
-RTT sample=32.144 estimated=32.642 deviation=1.204 timeout=100.000
-COMPLETE segments=41 retransmissions=0 time=344.549
-STATS segments_sent=41 retransmissions=0 dup_acks=0 timeouts=0 final_cwnd=8 avg_rtt=34.338 total_time=344.549
+ACK ack=39 rtt=31.997
+RTT sample=31.997 estimated=36.088 deviation=2.368 timeout=100.000
+ACK ack=40 rtt=32.311
+RTT sample=32.311 estimated=35.616 deviation=2.721 timeout=100.000
+COMPLETE segments=41 retransmissions=0 time=365.908
+STATS segments_sent=41 retransmissions=0 dup_acks=0 timeouts=0 final_cwnd=8 avg_rtt=34.976 total_time=365.908

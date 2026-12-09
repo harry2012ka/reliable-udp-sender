@@ -1,0 +1,632 @@
+CWND cwnd=1 ssthresh=64 phase=slow_start
+SEND seq=0 size=1000
+ACK ack=0 rtt=80.401
+RTT sample=80.401 estimated=80.401 deviation=40.200 timeout=241.202
+CWND cwnd=2 ssthresh=64 phase=slow_start
+SEND seq=1 size=1000
+SEND seq=2 size=1000
+ACK ack=1 rtt=64.196
+RTT sample=64.196 estimated=78.375 deviation=34.201 timeout=215.180
+CWND cwnd=3 ssthresh=64 phase=slow_start
+SEND seq=3 size=1000
+SEND seq=4 size=1000
+ACK ack=2 rtt=98.764
+RTT sample=98.764 estimated=80.924 deviation=30.748 timeout=203.917
+CWND cwnd=4 ssthresh=64 phase=slow_start
+SEND seq=5 size=1000
+SEND seq=6 size=1000
+ACK ack=3 rtt=60.666
+RTT sample=60.666 estimated=78.392 deviation=28.125 timeout=190.894
+CWND cwnd=5 ssthresh=64 phase=slow_start
+SEND seq=7 size=1000
+SEND seq=8 size=1000
+ACK ack=4 rtt=75.073
+RTT sample=75.073 estimated=77.977 deviation=21.924 timeout=165.672
+CWND cwnd=6 ssthresh=64 phase=slow_start
+SEND seq=9 size=1000
+SEND seq=10 size=1000
+ACK ack=5 rtt=66.226
+RTT sample=66.226 estimated=76.508 deviation=19.381 timeout=154.030
+CWND cwnd=7 ssthresh=64 phase=slow_start
+SEND seq=11 size=1000
+SEND seq=12 size=1000
+ACK ack=6 rtt=79.866
+RTT sample=79.866 estimated=76.928 deviation=15.375 timeout=138.427
+CWND cwnd=8 ssthresh=64 phase=slow_start
+SEND seq=13 size=1000
+SEND seq=14 size=1000
+DUP_ACK ack=6 count=1
+ACK ack=7 rtt=74.607
+RTT sample=74.607 estimated=76.638 deviation=12.111 timeout=125.083
+CWND cwnd=9 ssthresh=64 phase=slow_start
+SEND seq=15 size=1000
+SEND seq=16 size=1000
+DUP_ACK ack=7 count=1
+DUP_ACK ack=7 count=2
+DUP_ACK ack=7 count=3
+FAST_RETRANSMIT seq=8
+CWND cwnd=4 ssthresh=4 phase=congestion_avoidance
+RESEND seq=8 reason=fast_retransmit
+DUP_ACK ack=7 count=4
+DUP_ACK ack=7 count=5
+DUP_ACK ack=7 count=6
+DUP_ACK ack=7 count=7
+ACK ack=8
+TIMEOUT base=9 resending=8 rto_before=125.083 rto_after=250.166
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=9 reason=timeout
+RESEND seq=10 reason=timeout
+RESEND seq=11 reason=timeout
+RESEND seq=12 reason=timeout
+RESEND seq=13 reason=timeout
+RESEND seq=14 reason=timeout
+RESEND seq=15 reason=timeout
+RESEND seq=16 reason=timeout
+DUP_ACK ack=8 count=1
+DUP_ACK ack=8 count=2
+ACK ack=9
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+DUP_ACK ack=9 count=1
+ACK ack=10
+DUP_ACK ack=10 count=1
+TIMEOUT base=11 resending=6 rto_before=250.166 rto_after=500.331
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=11 reason=timeout
+RESEND seq=12 reason=timeout
+RESEND seq=13 reason=timeout
+RESEND seq=14 reason=timeout
+RESEND seq=15 reason=timeout
+RESEND seq=16 reason=timeout
+DUP_ACK ack=10 count=1
+DUP_ACK ack=10 count=2
+DUP_ACK ack=10 count=3
+FAST_RETRANSMIT seq=11
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+RESEND seq=11 reason=fast_retransmit
+DUP_ACK ack=10 count=4
+DUP_ACK ack=10 count=5
+ACK ack=11
+TIMEOUT base=12 resending=5 rto_before=500.331 rto_after=1000.662
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=12 reason=timeout
+RESEND seq=13 reason=timeout
+RESEND seq=14 reason=timeout
+RESEND seq=15 reason=timeout
+RESEND seq=16 reason=timeout
+DUP_ACK ack=11 count=1
+DUP_ACK ack=11 count=2
+ACK ack=12
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=13
+DUP_ACK ack=13 count=1
+TIMEOUT base=14 resending=3 rto_before=1000.662 rto_after=2001.325
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=14 reason=timeout
+RESEND seq=15 reason=timeout
+RESEND seq=16 reason=timeout
+DUP_ACK ack=13 count=1
+ACK ack=14
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+DUP_ACK ack=14 count=1
+TIMEOUT base=15 resending=2 rto_before=2001.325 rto_after=4002.649
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=15 reason=timeout
+RESEND seq=16 reason=timeout
+ACK ack=16
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=17 size=1000
+SEND seq=18 size=1000
+DUP_ACK ack=16 count=1
+ACK ack=17 rtt=77.305
+RTT sample=77.305 estimated=76.721 deviation=9.250 timeout=113.722
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=19 size=1000
+SEND seq=20 size=1000
+TIMEOUT base=18 resending=3 rto_before=113.722 rto_after=227.445
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=18 reason=timeout
+RESEND seq=19 reason=timeout
+RESEND seq=20 reason=timeout
+ACK ack=18
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+DUP_ACK ack=18 count=1
+TIMEOUT base=19 resending=2 rto_before=227.445 rto_after=454.889
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=19 reason=timeout
+RESEND seq=20 reason=timeout
+ACK ack=19
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=21 size=1000
+DUP_ACK ack=19 count=1
+TIMEOUT base=20 resending=2 rto_before=454.889 rto_after=909.778
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=20 reason=timeout
+RESEND seq=21 reason=timeout
+DUP_ACK ack=19 count=1
+ACK ack=20
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=22 size=1000
+DUP_ACK ack=20 count=1
+TIMEOUT base=21 resending=2 rto_before=909.778 rto_after=1819.557
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=21 reason=timeout
+RESEND seq=22 reason=timeout
+ACK ack=21
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=23 size=1000
+ACK ack=22
+SEND seq=24 size=1000
+ACK ack=23 rtt=68.911
+RTT sample=68.911 estimated=75.745 deviation=8.890 timeout=111.305
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=25 size=1000
+SEND seq=26 size=1000
+ACK ack=24 rtt=68.491
+RTT sample=68.491 estimated=74.838 deviation=8.481 timeout=108.762
+SEND seq=27 size=1000
+DUP_ACK ack=24 count=1
+ACK ack=25 rtt=110.407
+RTT sample=110.407 estimated=79.284 deviation=15.253 timeout=140.296
+SEND seq=28 size=1000
+DUP_ACK ack=25 count=1
+TIMEOUT base=26 resending=3 rto_before=140.296 rto_after=280.593
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=26 reason=timeout
+RESEND seq=27 reason=timeout
+RESEND seq=28 reason=timeout
+ACK ack=26
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=27
+SEND seq=29 size=1000
+DUP_ACK ack=27 count=1
+TIMEOUT base=28 resending=2 rto_before=280.593 rto_after=561.185
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=28 reason=timeout
+RESEND seq=29 reason=timeout
+DUP_ACK ack=27 count=1
+TIMEOUT base=28 resending=2 rto_before=561.185 rto_after=1122.371
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=28 reason=timeout
+RESEND seq=29 reason=timeout
+ACK ack=29
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=30 size=1000
+SEND seq=31 size=1000
+DUP_ACK ack=29 count=1
+ACK ack=30 rtt=107.275
+RTT sample=107.275 estimated=82.783 deviation=18.437 timeout=156.533
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=32 size=1000
+SEND seq=33 size=1000
+DUP_ACK ack=30 count=1
+DUP_ACK ack=30 count=2
+TIMEOUT base=31 resending=3 rto_before=156.533 rto_after=313.066
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=31 reason=timeout
+RESEND seq=32 reason=timeout
+RESEND seq=33 reason=timeout
+DUP_ACK ack=30 count=1
+ACK ack=31
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+TIMEOUT base=32 resending=2 rto_before=313.066 rto_after=626.132
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=32 reason=timeout
+RESEND seq=33 reason=timeout
+ACK ack=32
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=34 size=1000
+ACK ack=33
+SEND seq=35 size=1000
+ACK ack=34 rtt=66.963
+RTT sample=66.963 estimated=80.806 deviation=17.783 timeout=151.938
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=36 size=1000
+SEND seq=37 size=1000
+ACK ack=35 rtt=72.845
+RTT sample=72.845 estimated=79.811 deviation=15.327 timeout=141.120
+SEND seq=38 size=1000
+ACK ack=36 rtt=60.833
+RTT sample=60.833 estimated=77.438 deviation=16.240 timeout=142.398
+SEND seq=39 size=1000
+ACK ack=38 rtt=71.926
+RTT sample=71.926 estimated=76.749 deviation=13.558 timeout=130.981
+CWND cwnd=4 ssthresh=2 phase=congestion_avoidance
+SEND seq=40 size=1000
+SEND seq=41 size=1000
+SEND seq=42 size=1000
+ACK ack=39 rtt=67.716
+RTT sample=67.716 estimated=75.620 deviation=12.427 timeout=125.327
+SEND seq=43 size=1000
+ACK ack=40 rtt=64.595
+RTT sample=64.595 estimated=74.242 deviation=12.076 timeout=122.547
+SEND seq=44 size=1000
+ACK ack=41 rtt=84.118
+RTT sample=84.118 estimated=75.477 deviation=11.526 timeout=121.581
+CWND cwnd=5 ssthresh=2 phase=congestion_avoidance
+SEND seq=45 size=1000
+SEND seq=46 size=1000
+ACK ack=42 rtt=98.025
+RTT sample=98.025 estimated=78.295 deviation=14.282 timeout=135.422
+SEND seq=47 size=1000
+ACK ack=43 rtt=76.235
+RTT sample=76.235 estimated=78.038 deviation=11.226 timeout=122.943
+SEND seq=48 size=1000
+ACK ack=44 rtt=67.689
+RTT sample=67.689 estimated=76.744 deviation=11.007 timeout=120.771
+SEND seq=49 size=1000
+ACK ack=45 rtt=74.969
+RTT sample=74.969 estimated=76.522 deviation=8.699 timeout=111.318
+SEND seq=50 size=1000
+DUP_ACK ack=45 count=1
+DUP_ACK ack=45 count=2
+DUP_ACK ack=45 count=3
+FAST_RETRANSMIT seq=46
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+RESEND seq=46 reason=fast_retransmit
+DUP_ACK ack=45 count=4
+ACK ack=46
+TIMEOUT base=47 resending=4 rto_before=111.318 rto_after=222.635
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=47 reason=timeout
+RESEND seq=48 reason=timeout
+RESEND seq=49 reason=timeout
+RESEND seq=50 reason=timeout
+DUP_ACK ack=46 count=1
+DUP_ACK ack=46 count=2
+ACK ack=47
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+TIMEOUT base=48 resending=3 rto_before=222.635 rto_after=445.270
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=48 reason=timeout
+RESEND seq=49 reason=timeout
+RESEND seq=50 reason=timeout
+ACK ack=48
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=49
+SEND seq=51 size=1000
+TIMEOUT base=50 resending=2 rto_before=445.270 rto_after=890.541
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=50 reason=timeout
+RESEND seq=51 reason=timeout
+DUP_ACK ack=49 count=1
+ACK ack=50
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=52 size=1000
+DUP_ACK ack=50 count=1
+TIMEOUT base=51 resending=2 rto_before=890.541 rto_after=1781.081
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=51 reason=timeout
+RESEND seq=52 reason=timeout
+DUP_ACK ack=50 count=1
+ACK ack=51
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=53 size=1000
+DUP_ACK ack=51 count=1
+TIMEOUT base=52 resending=2 rto_before=1781.081 rto_after=3562.162
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=52 reason=timeout
+RESEND seq=53 reason=timeout
+ACK ack=52
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=54 size=1000
+ACK ack=53
+SEND seq=55 size=1000
+DUP_ACK ack=53 count=1
+TIMEOUT base=54 resending=2 rto_before=3562.162 rto_after=7124.325
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=54 reason=timeout
+RESEND seq=55 reason=timeout
+ACK ack=54
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=56 size=1000
+ACK ack=55
+SEND seq=57 size=1000
+ACK ack=56 rtt=64.796
+RTT sample=64.796 estimated=75.056 deviation=9.456 timeout=112.879
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=58 size=1000
+SEND seq=59 size=1000
+ACK ack=57 rtt=64.593
+RTT sample=64.593 estimated=73.749 deviation=9.708 timeout=112.579
+SEND seq=60 size=1000
+DUP_ACK ack=57 count=1
+DUP_ACK ack=57 count=2
+ACK ack=58 rtt=95.133
+RTT sample=95.133 estimated=76.422 deviation=12.627 timeout=126.929
+SEND seq=61 size=1000
+DUP_ACK ack=58 count=1
+TIMEOUT base=59 resending=3 rto_before=126.929 rto_after=253.858
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=59 reason=timeout
+RESEND seq=60 reason=timeout
+RESEND seq=61 reason=timeout
+ACK ack=59
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=60
+SEND seq=62 size=1000
+ACK ack=61
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=63 size=1000
+SEND seq=64 size=1000
+DUP_ACK ack=61 count=1
+DUP_ACK ack=61 count=2
+ACK ack=62 rtt=139.299
+RTT sample=139.299 estimated=84.281 deviation=25.190 timeout=185.040
+SEND seq=65 size=1000
+DUP_ACK ack=62 count=1
+TIMEOUT base=63 resending=3 rto_before=185.040 rto_after=370.079
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=63 reason=timeout
+RESEND seq=64 reason=timeout
+RESEND seq=65 reason=timeout
+DUP_ACK ack=62 count=1
+ACK ack=63
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+DUP_ACK ack=63 count=1
+TIMEOUT base=64 resending=2 rto_before=370.079 rto_after=740.159
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=64 reason=timeout
+RESEND seq=65 reason=timeout
+ACK ack=64
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=66 size=1000
+ACK ack=65
+SEND seq=67 size=1000
+ACK ack=66 rtt=89.562
+RTT sample=89.562 estimated=84.941 deviation=20.212 timeout=165.791
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=68 size=1000
+SEND seq=69 size=1000
+ACK ack=67 rtt=66.393
+RTT sample=66.393 estimated=82.623 deviation=19.796 timeout=161.809
+SEND seq=70 size=1000
+DUP_ACK ack=67 count=1
+ACK ack=68 rtt=108.183
+RTT sample=108.183 estimated=85.818 deviation=21.237 timeout=170.768
+SEND seq=71 size=1000
+DUP_ACK ack=68 count=1
+DUP_ACK ack=68 count=2
+TIMEOUT base=69 resending=3 rto_before=170.768 rto_after=341.535
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=69 reason=timeout
+RESEND seq=70 reason=timeout
+RESEND seq=71 reason=timeout
+DUP_ACK ack=68 count=1
+ACK ack=69
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+TIMEOUT base=70 resending=2 rto_before=341.535 rto_after=683.071
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=70 reason=timeout
+RESEND seq=71 reason=timeout
+ACK ack=70
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=72 size=1000
+ACK ack=71
+SEND seq=73 size=1000
+ACK ack=72 rtt=100.989
+RTT sample=100.989 estimated=87.714 deviation=19.721 timeout=166.598
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=74 size=1000
+SEND seq=75 size=1000
+ACK ack=73 rtt=101.437
+RTT sample=101.437 estimated=89.430 deviation=18.221 timeout=162.314
+SEND seq=76 size=1000
+ACK ack=74 rtt=68.760
+RTT sample=68.760 estimated=86.846 deviation=18.833 timeout=162.179
+SEND seq=77 size=1000
+DUP_ACK ack=74 count=1
+DUP_ACK ack=74 count=2
+TIMEOUT base=75 resending=3 rto_before=162.179 rto_after=324.358
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=75 reason=timeout
+RESEND seq=76 reason=timeout
+RESEND seq=77 reason=timeout
+DUP_ACK ack=74 count=1
+ACK ack=76
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=78 size=1000
+DUP_ACK ack=76 count=1
+TIMEOUT base=77 resending=2 rto_before=324.358 rto_after=648.717
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=77 reason=timeout
+RESEND seq=78 reason=timeout
+ACK ack=77
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=79 size=1000
+ACK ack=78
+SEND seq=80 size=1000
+ACK ack=79 rtt=95.575
+RTT sample=95.575 estimated=87.937 deviation=16.307 timeout=153.166
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=81 size=1000
+SEND seq=82 size=1000
+ACK ack=80 rtt=121.521
+RTT sample=121.521 estimated=92.135 deviation=20.627 timeout=174.641
+SEND seq=83 size=1000
+DUP_ACK ack=80 count=1
+ACK ack=81 rtt=75.313
+RTT sample=75.313 estimated=90.032 deviation=19.675 timeout=168.734
+SEND seq=84 size=1000
+DUP_ACK ack=81 count=1
+DUP_ACK ack=81 count=2
+TIMEOUT base=82 resending=3 rto_before=168.734 rto_after=337.468
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=82 reason=timeout
+RESEND seq=83 reason=timeout
+RESEND seq=84 reason=timeout
+DUP_ACK ack=81 count=1
+ACK ack=82
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=83
+SEND seq=85 size=1000
+DUP_ACK ack=83 count=1
+TIMEOUT base=84 resending=2 rto_before=337.468 rto_after=674.937
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=84 reason=timeout
+RESEND seq=85 reason=timeout
+ACK ack=84
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=86 size=1000
+DUP_ACK ack=84 count=1
+TIMEOUT base=85 resending=2 rto_before=674.937 rto_after=1349.874
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=85 reason=timeout
+RESEND seq=86 reason=timeout
+DUP_ACK ack=84 count=1
+ACK ack=85
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=87 size=1000
+DUP_ACK ack=85 count=1
+TIMEOUT base=86 resending=2 rto_before=1349.874 rto_after=2699.747
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=86 reason=timeout
+RESEND seq=87 reason=timeout
+ACK ack=86
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=88 size=1000
+ACK ack=87
+SEND seq=89 size=1000
+DUP_ACK ack=87 count=1
+ACK ack=88 rtt=94.525
+RTT sample=94.525 estimated=90.594 deviation=15.880 timeout=154.113
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=90 size=1000
+SEND seq=91 size=1000
+DUP_ACK ack=88 count=1
+DUP_ACK ack=88 count=2
+TIMEOUT base=89 resending=3 rto_before=154.113 rto_after=308.225
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=89 reason=timeout
+RESEND seq=90 reason=timeout
+RESEND seq=91 reason=timeout
+ACK ack=89
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=90
+SEND seq=92 size=1000
+ACK ack=91
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=93 size=1000
+SEND seq=94 size=1000
+ACK ack=92 rtt=59.841
+RTT sample=59.841 estimated=86.750 deviation=19.598 timeout=165.142
+SEND seq=95 size=1000
+ACK ack=93 rtt=66.242
+RTT sample=66.242 estimated=84.186 deviation=19.825 timeout=163.488
+SEND seq=96 size=1000
+ACK ack=94 rtt=81.248
+RTT sample=81.248 estimated=83.819 deviation=15.604 timeout=146.234
+CWND cwnd=4 ssthresh=2 phase=congestion_avoidance
+SEND seq=97 size=1000
+SEND seq=98 size=1000
+ACK ack=96 rtt=57.617
+RTT sample=57.617 estimated=80.544 deviation=18.253 timeout=153.557
+SEND seq=99 size=1000
+SEND seq=100 size=1000
+ACK ack=97 rtt=60.503
+RTT sample=60.503 estimated=78.039 deviation=18.700 timeout=152.839
+SEND seq=101 size=1000
+ACK ack=98 rtt=75.268
+RTT sample=75.268 estimated=77.692 deviation=14.718 timeout=136.563
+CWND cwnd=5 ssthresh=2 phase=congestion_avoidance
+SEND seq=102 size=1000
+SEND seq=103 size=1000
+ACK ack=101 rtt=63.836
+RTT sample=63.836 estimated=75.960 deviation=14.502 timeout=133.969
+SEND seq=104 size=1000
+SEND seq=105 size=1000
+SEND seq=106 size=1000
+ACK ack=102 rtt=94.696
+RTT sample=94.696 estimated=78.302 deviation=15.561 timeout=140.544
+SEND seq=107 size=1000
+ACK ack=103 rtt=115.176
+RTT sample=115.176 estimated=82.911 deviation=20.889 timeout=166.467
+CWND cwnd=6 ssthresh=2 phase=congestion_avoidance
+SEND seq=108 size=1000
+SEND seq=109 size=1000
+ACK ack=104 rtt=79.135
+RTT sample=79.135 estimated=82.439 deviation=16.611 timeout=148.882
+SEND seq=110 size=1000
+DUP_ACK ack=104 count=1
+DUP_ACK ack=104 count=2
+DUP_ACK ack=104 count=3
+FAST_RETRANSMIT seq=105
+CWND cwnd=3 ssthresh=3 phase=congestion_avoidance
+RESEND seq=105 reason=fast_retransmit
+DUP_ACK ack=104 count=4
+ACK ack=105
+TIMEOUT base=106 resending=5 rto_before=148.882 rto_after=297.764
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=106 reason=timeout
+RESEND seq=107 reason=timeout
+RESEND seq=108 reason=timeout
+RESEND seq=109 reason=timeout
+RESEND seq=110 reason=timeout
+DUP_ACK ack=105 count=1
+DUP_ACK ack=105 count=2
+DUP_ACK ack=105 count=3
+FAST_RETRANSMIT seq=106
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+RESEND seq=106 reason=fast_retransmit
+DUP_ACK ack=105 count=4
+ACK ack=106
+TIMEOUT base=107 resending=4 rto_before=297.764 rto_after=595.529
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=107 reason=timeout
+RESEND seq=108 reason=timeout
+RESEND seq=109 reason=timeout
+RESEND seq=110 reason=timeout
+DUP_ACK ack=106 count=1
+DUP_ACK ack=106 count=2
+ACK ack=107
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+DUP_ACK ack=107 count=1
+TIMEOUT base=108 resending=3 rto_before=595.529 rto_after=1191.058
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=108 reason=timeout
+RESEND seq=109 reason=timeout
+RESEND seq=110 reason=timeout
+ACK ack=108
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=109
+SEND seq=111 size=1000
+DUP_ACK ack=109 count=1
+TIMEOUT base=110 resending=2 rto_before=1191.058 rto_after=2382.115
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=110 reason=timeout
+RESEND seq=111 reason=timeout
+ACK ack=110
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=112 size=1000
+DUP_ACK ack=110 count=1
+TIMEOUT base=111 resending=2 rto_before=2382.115 rto_after=4764.230
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=111 reason=timeout
+RESEND seq=112 reason=timeout
+ACK ack=111
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+SEND seq=113 size=1000
+ACK ack=112
+SEND seq=114 size=1000
+ACK ack=113 rtt=63.779
+RTT sample=63.779 estimated=80.107 deviation=17.123 timeout=148.599
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+SEND seq=115 size=1000
+SEND seq=116 size=1000
+ACK ack=114 rtt=67.671
+RTT sample=67.671 estimated=78.552 deviation=15.951 timeout=142.358
+SEND seq=117 size=1000
+ACK ack=115 rtt=65.772
+RTT sample=65.772 estimated=76.955 deviation=15.158 timeout=137.589
+SEND seq=118 size=1000
+ACK ack=116 rtt=94.615
+RTT sample=94.615 estimated=79.162 deviation=15.784 timeout=142.298
+CWND cwnd=4 ssthresh=2 phase=congestion_avoidance
+SEND seq=119 size=1000
+ACK ack=117 rtt=76.914
+RTT sample=76.914 estimated=78.881 deviation=12.400 timeout=128.481
+ACK ack=118 rtt=64.708
+RTT sample=64.708 estimated=77.110 deviation=12.843 timeout=128.483
+ACK ack=119 rtt=99.601
+RTT sample=99.601 estimated=79.921 deviation=15.255 timeout=140.942
+COMPLETE segments=120 retransmissions=111 time=29433.745
+STATS segments_sent=120 retransmissions=111 dup_acks=86 timeouts=37 final_cwnd=4 avg_rtt=80.196 total_time=29433.745
